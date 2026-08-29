@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Mithun Gowda TR 🎉</title>
+
+    <style>
+
+        /* ==========================================
+           BASIC RESET
+        ========================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: white;
+            overflow-x: hidden;
+
+            background:
+                radial-gradient(
+                    circle at 10% 15%,
+                    rgba(0, 220, 255, 0.55),
+                    transparent 22%
+                ),
+
+                radial-gradient(
+                    circle at 90% 20%,
+                    rgba(255, 120, 0, 0.65),
+                    transparent 25%
+                ),
+
+                radial-gradient(
+                    circle at 50% 100%,
+                    rgba(255, 0, 120, 0.35),
+                    transparent 35%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #05062b,
+                    #10072f 45%,
+                    #22051f
+                );
+        }
+
+
+        /* ==========================================
+           BACKGROUND CONFETTI
+        ========================================== */
+
+        #backgroundConfetti {
+            position: fixed;
+            inset: 0;
+
+            pointer-events: none;
+
+            z-index: 1;
+
+            overflow: hidden;
+        }
+
+        .confetti {
+            position: absolute;
+
+            top: -30px;
+
+            width: 10px;
+            height: 18px;
+
+            animation:
+                fall linear infinite;
+        }
+
+        .confetti:nth-child(3n) {
+            border-radius: 50%;
+        }
+
+        .confetti:nth-child(4n) {
+            width: 7px;
+            height: 14px;
+        }
+
+        @keyframes fall {
+
+            0% {
+                transform:
+                    translateY(-40px)
+                    rotate(0deg);
+
+                opacity: 1;
+            }
+
+            100% {
+                transform:
+                    translateY(110vh)
+                    rotate(720deg);
+
+                opacity: 0.15;
+            }
+        }
+
+
+        /* ==========================================
+           OPENING POPUP
+        ========================================== */
+
+        .popup {
+            position: fixed;
+
+            inset: 0;
+
+            z-index: 9999;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            padding: 20px;
+
+            background:
+                rgba(3, 5, 28, 0.90);
+
+            backdrop-filter: blur(8px);
+        }
+
+        .popup-box {
+            width: min(92%, 520px);
+
+            text-align: center;
+
+            padding: 42px 28px;
+
+            border:
+                1px solid
+                rgba(255, 255, 255, 0.25);
+
+            border-radius: 28px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(8, 18, 65, 0.96),
+                    rgba(45, 7, 52, 0.96)
+                );
+
+            box-shadow:
+                0 0 60px
+                rgba(0, 200, 255, 0.20),
+
+                0 25px 80px
+                rgba(0, 0, 0, 0.50);
+        }
+
+        .party {
+            font-size: 75px;
+
+            animation:
+                bounce 1.2s infinite;
+        }
+
+        .popup h2 {
+            margin: 15px 0;
+
+            font-size:
+                clamp(30px, 7vw, 48px);
+        }
+
+        .popup p {
+            font-size: 18px;
+
+            line-height: 1.6;
+
+            margin-bottom: 25px;
+        }
+
+        .open-btn,
+        .surprise-btn {
+
+            border: none;
+
+            border-radius: 50px;
+
+            padding:
+                15px 32px;
+
+            color: white;
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff8a00,
+                    #ff007f,
+                    #9d2cff
+                );
+
+            box-shadow:
+                0 10px 30px
+                rgba(255, 0, 130, 0.35);
+
+            transition:
+                0.25s;
+        }
+
+        .open-btn:hover,
+        .surprise-btn:hover {
+
+            transform:
+                scale(1.06);
+
+            box-shadow:
+                0 12px 40px
+                rgba(255, 0, 130, 0.55);
+        }
+
+
+        /* ==========================================
+           MAIN CARD
+        ========================================== */
+
+        .container {
+
+            position: relative;
+
+            z-index: 2;
+
+            width: 92%;
+
+            max-width: 850px;
+
+            margin:
+                35px auto;
+
+            padding:
+                45px 30px 35px;
+
+            text-align: center;
+
+            border:
+                1px solid
+                rgba(255, 255, 255, 0.28);
+
+            border-radius: 40px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(5, 9, 45, 0.90),
+                    rgba(30, 5, 45, 0.86)
+                );
+
+            box-shadow:
+
+                0 25px 80px
+                rgba(0, 0, 0, 0.45),
+
+                0 0 80px
+                rgba(255, 0, 140, 0.10);
+
+            overflow: hidden;
+        }
+
+
+        .container::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: -2px;
+
+            border-radius: 42px;
+
+            padding: 2px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #00eaff,
+                    #ff0099,
+                    #ffd000,
+                    #00eaff
+                );
+
+            -webkit-mask:
+                linear-gradient(#000 0 0)
+                content-box,
+
+                linear-gradient(#000 0 0);
+
+            -webkit-mask-composite: xor;
+
+            mask-composite: exclude;
+
+            pointer-events: none;
+
+            opacity: 0.8;
+        }
+
+
+        /* ==========================================
+           RIBBON
+        ========================================== */
+
+        .ribbon {
+
+            display: inline-block;
+
+            padding:
+                10px 24px;
+
+            border-radius: 50px;
+
+            color: #171027;
+
+            font-weight: 800;
+
+            letter-spacing: 1px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #ffd000,
+                    #ff9d00,
+                    #ffd000
+                );
+
+            box-shadow:
+                0 8px 25px
+                rgba(255, 180, 0, 0.25);
+        }
+
+
+        /* ==========================================
+           CAKE
+        ========================================== */
+
+        .cake {
+
+            font-size: 90px;
+
+            margin:
+                22px 0 8px;
+
+            filter:
+                drop-shadow(
+                    0 0 18px
+                    rgba(255, 180, 0, 0.35)
+                );
+
+            animation:
+                bounce 2s infinite;
+        }
+
+
+        /* ==========================================
+           TITLE
+        ========================================== */
+
+        h1 {
+
+            font-size:
+                clamp(50px, 10vw, 92px);
+
+            line-height: 1;
+
+            font-family: cursive;
+
+            font-style: italic;
+
+            background:
+                linear-gradient(
+                    180deg,
+                    #ffffff,
+                    #ffccff 40%,
+                    #ffad00
+                );
+
+            -webkit-background-clip: text;
+
+            color: transparent;
+
+            text-shadow:
+                0 0 25px
+                rgba(255, 100, 220, 0.30);
+        }
+
+
+        .name {
+
+            margin:
+                15px 0;
+
+            font-size:
+                clamp(28px, 6vw, 48px);
+
+            font-weight: 800;
+        }
+
+
+        .date {
+
+            display: inline-block;
+
+            margin:
+                8px 0 25px;
+
+            padding:
+                10px 25px;
+
+            border-radius: 50px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #812cff,
+                    #d20cff
+                );
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            box-shadow:
+                0 8px 25px
+                rgba(150, 0, 255, 0.30);
+        }
+
+
+        /* ==========================================
+           MESSAGE
+        ========================================== */
+
+        .message-box {
+
+            max-width: 650px;
+
+            margin: auto;
+
+            padding:
+                28px 25px;
+
+            border:
+                1px solid
+                rgba(255, 200, 0, 0.50);
+
+            border-radius: 28px;
+
+            background:
+                rgba(4, 7, 35, 0.72);
+
+            box-shadow:
+                inset 0 0 35px
+                rgba(255, 130, 0, 0.06);
+        }
+
+
+        .message {
+
+            font-size: 18px;
+
+            line-height: 1.8;
+        }
+
+
+        .message .hello {
+
+            color: #ffd000;
+
+            font-size: 22px;
+
+            font-weight: 800;
+        }
+
+
+        .message b {
+
+            color: #00eaff;
+
+            font-size: 20px;
+        }
+
+
+        /* ==========================================
+           SURPRISE
+        ========================================== */
+
+        .surprise-btn {
+
+            margin-top: 25px;
+        }
+
+
+        #surprise {
+
+            display: none;
+
+            max-width: 650px;
+
+            margin:
+                25px auto 0;
+
+            padding: 24px;
+
+            border:
+                1px solid
+                rgba(0, 255, 180, 0.50);
+
+            border-radius: 25px;
+
+            background:
+                rgba(0, 50, 55, 0.45);
+
+            font-size: 18px;
+
+            line-height: 1.7;
+
+            animation:
+                appear 0.6s ease;
+        }
+
+
+        #surprise b {
+
+            color: #00ffae;
+        }
+
+
+        /* ==========================================
+           COLOR PAPER BLAST
+        ========================================== */
+
+        .blast {
+
+            position: fixed;
+
+            left: 50%;
+            top: 60%;
+
+            width: 8px;
+            height: 8px;
+
+            z-index: 9998;
+
+            pointer-events: none;
+        }
+
+
+        .blast-piece {
+
+            position: absolute;
+
+            width: 9px;
+            height: 18px;
+
+            border-radius: 2px;
+
+            animation:
+                blast 1.8s
+                cubic-bezier(.15, .8, .3, 1)
+                forwards;
+        }
+
+
+        @keyframes blast {
+
+            0% {
+
+                transform:
+                    translate(0, 0)
+                    rotate(0deg);
+
+                opacity: 1;
+            }
+
+            100% {
+
+                transform:
+                    translate(var(--x), var(--y))
+                    rotate(var(--r));
+
+                opacity: 0;
+            }
+        }
+
+
+        /* ==========================================
+           GENERAL ANIMATIONS
+        ========================================== */
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+            }
+
+            50% {
+
+                transform:
+                    translateY(-12px);
+            }
+        }
+
+
+        @keyframes appear {
+
+            from {
+
+                transform:
+                    scale(0.75);
+
+                opacity: 0;
+            }
+
+            to {
+
+                transform:
+                    scale(1);
+
+                opacity: 1;
+            }
+        }
+
+
+        /* ==========================================
+           FOOTER
+        ========================================== */
+
+        footer {
+
+            margin-top: 30px;
+
+            color: #ddd;
+
+            font-size: 15px;
+        }
+
+
+        /* ==========================================
+           MOBILE
+        ========================================== */
+
+        @media (max-width: 600px) {
+
+            .container {
+
+                padding:
+                    32px 17px;
+            }
+
+            .cake {
+
+                font-size: 70px;
+            }
+
+            .message {
+
+                font-size: 16px;
+            }
+
+            .popup-box {
+
+                padding:
+                    35px 20px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     BACKGROUND CONFETTI
+========================================== -->
+
+<div id="backgroundConfetti"></div>
+
+
+<!-- ==========================================
+     MUSIC
+
+     IMPORTANT:
+     Keep this MP3 in the same folder
+     as index.html.
+========================================== -->
+
+<audio
+    id="birthdayMusic"
+    preload="auto">
+
+    <source
+        src="Tu Jo Hain-Downringtone.com.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+
+<!-- ==========================================
+     OPENING POPUP
+========================================== -->
+
+<div
+    class="popup"
+    id="birthdayPopup">
+
+    <div class="popup-box">
+
+        <div class="party">
+            🎉
+        </div>
+
+
+        <h2>
+            Hey UnKnown! 🎊
+        </h2>
+
+
+        <p>
+            Someone made a little birthday surprise
+            especially for you... 💙
+        </p>
+
+
+        <button
+            class="open-btn"
+            onclick="openBirthday()">
+
+            Open Your Surprise ✨
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ==========================================
+     MAIN WEBSITE
+========================================== -->
+
+<div class="container">
+
+
+    <div class="ribbon">
+        ⭐ A SPECIAL DAY ⭐
+    </div>
+
+
+    <div class="cake">
+        🎂
+    </div>
+
+
+    <h1>
+        Happy Birthday
+    </h1>
+
+
+    <div class="name">
+        Un-Known 🎉
+    </div>
+
+
+    <div class="date">
+        📅 Date
+    </div>
+
+
+    <!-- ======================================
+         MESSAGE
+    ======================================= -->
+
+    <div class="message-box">
+
+        <p class="message">
+
+            <span class="hello">
+                Dear Un-Known, 🎉
+            </span>
+
+            <br><br>
+
+            Wishing you the happiest birthday ever! 🎂✨
+
+            <br><br>
+
+            May your special day be filled with joy,
+            laughter, success, amazing memories and
+            endless happiness. 🌟
+
+            <br><br>
+
+            May all your dreams come true and may you
+            achieve everything you wish for in life. 🚀
+
+            <br><br>
+
+            Keep smiling, keep shining and always
+            believe in yourself! 💪✨
+
+            <br><br>
+
+            <b>
+                Happy Birthday once again, Un-Known! 🥳
+            </b>
+
+        </p>
+
+    </div>
+
+
+    <!-- ======================================
+         ONE MORE SURPRISE
+    ======================================= -->
+
+    <button
+        class="surprise-btn"
+        onclick="showSurprise()">
+
+        🎁 One More Surprise
+
+    </button>
+
+
+    <div id="surprise">
+
+        🎊✨ You are truly amazing! ✨🎊
+
+        <br><br>
+
+        May this new year of your life bring
+        countless happy moments, great success
+        and beautiful memories.
+
+        <br><br>
+
+        <b>
+            — From your (example - Best Friend) 💜
+        </b>
+
+    </div>
+
+
+    <footer>
+
+        Made with ❤️, friendship & lots of good wishes
+
+    </footer>
+
+</div>
+
+
+<script>
+
+
+/* ==========================================
+   BACKGROUND CONFETTI
+========================================== */
+
+const confettiContainer =
+    document.getElementById(
+        "backgroundConfetti"
+    );
+
+
+const colors = [
+
+    "#ff1744",
+    "#00e5ff",
+    "#ffd000",
+    "#76ff03",
+    "#ff00c8",
+    "#9d2cff",
+    "#ff7b00",
+    "#ffffff"
+
+];
+
+
+for (let i = 0; i < 80; i++) {
+
+    const piece =
+        document.createElement("div");
+
+
+    piece.className =
+        "confetti";
+
+
+    piece.style.left =
+        Math.random() * 100 + "vw";
+
+
+    piece.style.animationDuration =
+        (4 + Math.random() * 7) + "s";
+
+
+    piece.style.animationDelay =
+        (-Math.random() * 10) + "s";
+
+
+    piece.style.background =
+        colors[
+            Math.floor(
+                Math.random() * colors.length
+            )
+        ];
+
+
+    confettiContainer.appendChild(
+        piece
+    );
+}
+
+
+/* ==========================================
+   MUSIC
+
+   There is ONLY ONE audio element.
+
+   The music starts ONLY when
+   openBirthday() is called.
+
+   The second surprise NEVER starts
+   the music.
+========================================== */
+
+const music =
+    document.getElementById(
+        "birthdayMusic"
+    );
+
+
+let musicStarted = false;
+
+
+/* ==========================================
+   OPEN YOUR SURPRISE
+========================================== */
+
+function openBirthday() {
+
+
+    /* Hide popup */
+
+    document.getElementById(
+        "birthdayPopup"
+    ).style.display = "none";
+
+
+    /*
+        Start music ONLY ONCE.
+    */
+
+    if (!musicStarted) {
+
+        musicStarted = true;
+
+        music.volume = 0.55;
+
+
+        music.play().catch(
+            function(error) {
+
+                console.log(
+                    "Music could not start:",
+                    error
+                );
+
+            }
+        );
+
+    }
+
+
+    /*
+        First color paper blast.
+    */
+
+    createBlast(120);
+
+}
+
+
+/* ==========================================
+   MUSIC LOOP
+========================================== */
+
+/*
+    When the song reaches its end,
+    restart the SAME audio element.
+
+    This does NOT create another song.
+
+    This event listener is registered
+    only ONCE.
+*/
+
+music.addEventListener(
+    "ended",
+    function() {
+
+        if (musicStarted) {
+
+            music.currentTime = 0;
+
+            music.play().catch(
+                function(error) {
+
+                    console.log(
+                        "Music could not restart:",
+                        error
+                    );
+
+                }
+            );
+
+        }
+
+    }
+);
+
+
+/* ==========================================
+   ONE MORE SURPRISE
+========================================== */
+
+function showSurprise() {
+
+
+    /*
+        Show the hidden message.
+    */
+
+    document.getElementById(
+        "surprise"
+    ).style.display = "block";
+
+
+    /*
+        IMPORTANT:
+
+        There is NO music.play() here.
+
+        There is NO music.currentTime = 0 here.
+
+        There is NO new Audio() here.
+
+        Therefore clicking this button
+        will NOT start another song.
+    */
+
+
+    /*
+        Only create the colorful
+        paper-blast animation.
+    */
+
+    createBlast(160);
+
+}
+
+
+/* ==========================================
+   COLOR PAPER BLAST
+========================================== */
+
+function createBlast(amount) {
+
+
+    const blast =
+        document.createElement("div");
+
+
+    blast.className =
+        "blast";
+
+
+    for (let i = 0; i < amount; i++) {
+
+
+        const piece =
+            document.createElement("div");
+
+
+        piece.className =
+            "blast-piece";
+
+
+        const angle =
+            Math.random() *
+            Math.PI *
+            2;
+
+
+        const distance =
+            120 +
+            Math.random() *
+            500;
+
+
+        const x =
+            Math.cos(angle) *
+            distance;
+
+
+        const y =
+            Math.sin(angle) *
+            distance;
+
+
+        const rotation =
+            Math.random() *
+            1200 -
+            600;
+
+
+        piece.style.setProperty(
+            "--x",
+            x + "px"
+        );
+
+
+        piece.style.setProperty(
+            "--y",
+            y + "px"
+        );
+
+
+        piece.style.setProperty(
+            "--r",
+            rotation + "deg"
+        );
+
+
+        piece.style.background =
+            colors[
+                Math.floor(
+                    Math.random() *
+                    colors.length
+                )
+            ];
+
+
+        piece.style.animationDelay =
+            Math.random() *
+            0.12 +
+            "s";
+
+
+        blast.appendChild(
+            piece
+        );
+
+    }
+
+
+    document.body.appendChild(
+        blast
+    );
+
+
+    setTimeout(
+        function() {
+
+            blast.remove();
+
+        },
+        2200
+    );
+
+}
+
+</script>
+
+</body>
+
+</html>
